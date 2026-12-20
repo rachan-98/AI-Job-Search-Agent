@@ -1,0 +1,80 @@
+# ============================================================
+# PRIVACY: personal data must never be committed
+# ============================================================
+
+# Candidate profile, resume and all profile configuration
+profile/
+
+# Resumes / CVs / cover letters / documents anywhere in the repo
+resume*
+cv*.pdf
+cv*.docx
+*.pdf
+*.docx
+*.doc
+*.odt
+cover-letters/
+resumes/
+
+# Application records, job data, tracking, exports
+applications/
+data/
+tracking/
+exports/
+outputs/
+reports/
+*.applications.json
+*.jsonl
+*.csv
+*.xlsx
+
+# Phase reports contain personal details (salary, experience, contact)
+docs/phase-*-report.md
+
+# Credentials, secrets, API keys, tokens, sessions
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*
+secrets*
+token*.json
+cookies*
+**/sessions/
+.claude/settings.local.json
+
+# Browser automation artefacts (may show personal data)
+screenshots/
+*.gif
+*.har
+browser-profile/
+playwright/.auth/
+
+# Local databases, caches and logs
+*.db
+*.sqlite
+*.sqlite3
+logs/
+*.log
+.cache/
+
+# ============================================================
+# Tooling
+# ============================================================
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+dist/
+build/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Temp files
+*.tmp

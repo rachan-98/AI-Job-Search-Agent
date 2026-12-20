@@ -1,0 +1,22 @@
+{
+  "name": "ai-job-search-agent",
+  "version": "0.4.0",
+  "private": true,
+  "description": "Personal job discovery, verification and matching agent (local, no dependencies).",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test \"tests/*.test.mjs\"",
+    "jobs": "node scripts/jobs.mjs",
+    "run-search": "node scripts/jobs.mjs run",
+    "report": "node scripts/jobs.mjs report",
+    "dashboard": "node src/server/server.mjs",
+    "dashboard:install": "npm --prefix dashboard install",
+    "dashboard:build": "npm --prefix dashboard run build",
+    "dashboard:dev": "npm --prefix dashboard run dev"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}

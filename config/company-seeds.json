@@ -1,0 +1,1595 @@
+{
+  "schema_version": "1.0.0",
+  "_meta": {
+    "purpose": "Candidate employers to probe. A seed is NOT verified until `companies:discover` confirms its public ATS board responds. Results are stored in data/companies/companies.json.",
+    "fields": {
+      "ats": "greenhouse | greenhouse_eu | lever | lever_eu | ashby",
+      "token": "Public board token / site name used by the ATS API",
+      "website": "Official website from agent knowledge; checked for reachability by `companies:verify-sites`. null if unknown.",
+      "discovered_via": "agent_knowledge | web_search:<date>",
+      "flags": "intermediary = recruiting agency / staffing platform posting for undisclosed clients"
+    },
+    "add_more": "Append seeds here or run: node scripts/jobs.mjs companies:add --ats lever --token <token> --name \"Name\""
+  },
+  "seeds": [
+    {
+      "name": "Postman",
+      "ats": "greenhouse",
+      "token": "postman",
+      "website": "https://www.postman.com",
+      "type": "global_product",
+      "domains": [
+        "devtools",
+        "saas"
+      ],
+      "discovered_via": "web_search:2026-11-29"
+    },
+    {
+      "name": "HackerRank",
+      "ats": "greenhouse",
+      "token": "hackerrank",
+      "website": "https://www.hackerrank.com",
+      "type": "global_product",
+      "domains": [
+        "hr-tech",
+        "saas"
+      ],
+      "discovered_via": "web_search:2026-11-29"
+    },
+    {
+      "name": "Couchbase",
+      "ats": "greenhouse",
+      "token": "couchbaseinc",
+      "website": "https://www.couchbase.com",
+      "type": "global_product",
+      "domains": [
+        "database"
+      ],
+      "discovered_via": "web_search:2026-11-29"
+    },
+    {
+      "name": "Currencies Direct",
+      "ats": "greenhouse_eu",
+      "token": "currenciesdirect",
+      "website": "https://www.currenciesdirect.com",
+      "type": "mnc",
+      "domains": [
+        "fintech"
+      ],
+      "discovered_via": "web_search:2026-11-29"
+    },
+    {
+      "name": "Risa Labs",
+      "ats": "greenhouse_eu",
+      "token": "risalabs",
+      "website": null,
+      "type": "funded_startup",
+      "domains": [
+        "health-tech",
+        "ai"
+      ],
+      "discovered_via": "web_search:2026-11-29"
+    },
+    {
+      "name": "New Relic",
+      "ats": "greenhouse",
+      "token": "newrelic",
+      "website": "https://newrelic.com",
+      "type": "global_product",
+      "domains": [
+        "devtools",
+        "saas"
+      ],
+      "discovered_via": "web_search:2026-11-29"
+    },
+    {
+      "name": "MongoDB",
+      "ats": "greenhouse",
+      "token": "mongodb",
+      "website": "https://www.mongodb.com",
+      "type": "global_product",
+      "domains": [
+        "database"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "Databricks",
+      "ats": "greenhouse",
+      "token": "databricks",
+      "website": "https://www.databricks.com",
+      "type": "global_product",
+      "domains": [
+        "data",
+        "ai"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "Stripe",
+      "ats": "greenhouse",
+      "token": "stripe",
+      "website": "https://stripe.com",
+      "type": "global_product",
+      "domains": [
+        "fintech"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "Twilio",
+      "ats": "greenhouse",
+      "token": "twilio",
+      "website": "https://www.twilio.com",
+      "type": "global_product",
+      "domains": [
+        "saas",
+        "communications"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "Samsara",
+      "ats": "greenhouse",
+      "token": "samsara",
+      "website": "https://www.samsara.com",
+      "type": "global_product",
+      "domains": [
+        "mobility",
+        "iot"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "GitLab",
+      "ats": "greenhouse",
+      "token": "gitlab",
+      "website": "https://about.gitlab.com",
+      "type": "global_product",
+      "domains": [
+        "devtools"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "Elastic",
+      "ats": "greenhouse",
+      "token": "elastic",
+      "website": "https://www.elastic.co",
+      "type": "global_product",
+      "domains": [
+        "search",
+        "saas"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "Rubrik",
+      "ats": "greenhouse",
+      "token": "rubrik",
+      "website": "https://www.rubrik.com",
+      "type": "global_product",
+      "domains": [
+        "security"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "Druva",
+      "ats": "greenhouse",
+      "token": "druva",
+      "website": "https://www.druva.com",
+      "type": "global_product",
+      "domains": [
+        "saas"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "BrowserStack",
+      "ats": "greenhouse",
+      "token": "browserstack",
+      "website": "https://www.browserstack.com",
+      "type": "global_product",
+      "domains": [
+        "devtools"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "PhonePe",
+      "ats": "greenhouse",
+      "token": "phonepe",
+      "website": "https://www.phonepe.com",
+      "type": "funded_startup",
+      "domains": [
+        "fintech"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "Groww",
+      "ats": "greenhouse",
+      "token": "groww",
+      "website": "https://groww.in",
+      "type": "funded_startup",
+      "domains": [
+        "fintech"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "Okta",
+      "ats": "greenhouse",
+      "token": "okta",
+      "website": "https://www.okta.com",
+      "type": "global_product",
+      "domains": [
+        "security",
+        "saas"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "Coinbase",
+      "ats": "greenhouse",
+      "token": "coinbase",
+      "website": "https://www.coinbase.com",
+      "type": "global_product",
+      "domains": [
+        "fintech"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "Canonical",
+      "ats": "greenhouse",
+      "token": "canonical",
+      "website": "https://canonical.com",
+      "type": "global_product",
+      "domains": [
+        "open-source"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "Airbnb",
+      "ats": "greenhouse",
+      "token": "airbnb",
+      "website": "https://www.airbnb.com",
+      "type": "global_product",
+      "domains": [
+        "marketplace"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "Remote",
+      "ats": "greenhouse",
+      "token": "remotecom",
+      "website": "https://remote.com",
+      "type": "global_product",
+      "domains": [
+        "hr-tech"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "Agoda",
+      "ats": "greenhouse",
+      "token": "agoda",
+      "website": "https://www.agoda.com",
+      "type": "global_product",
+      "domains": [
+        "travel"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "Mindtickle",
+      "ats": "greenhouse",
+      "token": "mindtickle",
+      "website": "https://www.mindtickle.com",
+      "type": "funded_startup",
+      "domains": [
+        "saas"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "Innovaccer",
+      "ats": "greenhouse",
+      "token": "innovaccer",
+      "website": "https://innovaccer.com",
+      "type": "funded_startup",
+      "domains": [
+        "health-tech"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "Clari",
+      "ats": "greenhouse",
+      "token": "clari",
+      "website": "https://www.clari.com",
+      "type": "funded_startup",
+      "domains": [
+        "saas"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "Zenoti",
+      "ats": "greenhouse",
+      "token": "zenoti",
+      "website": "https://www.zenoti.com",
+      "type": "funded_startup",
+      "domains": [
+        "saas"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "Spotnana",
+      "ats": "greenhouse",
+      "token": "spotnana",
+      "website": "https://www.spotnana.com",
+      "type": "funded_startup",
+      "domains": [
+        "travel"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "Wikimedia Foundation",
+      "ats": "greenhouse",
+      "token": "wikimedia",
+      "website": "https://wikimediafoundation.org",
+      "type": "non_profit",
+      "domains": [
+        "open-source"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "Mozilla",
+      "ats": "greenhouse",
+      "token": "mozilla",
+      "website": "https://www.mozilla.org",
+      "type": "global_product",
+      "domains": [
+        "open-source"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "Intercom",
+      "ats": "greenhouse",
+      "token": "intercom",
+      "website": "https://www.intercom.com",
+      "type": "global_product",
+      "domains": [
+        "saas"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "Razorpay",
+      "ats": "greenhouse",
+      "token": "razorpaysoftwareprivatelimited",
+      "website": "https://razorpay.com",
+      "type": "funded_startup",
+      "domains": [
+        "fintech"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "CRED",
+      "ats": "lever",
+      "token": "cred",
+      "website": "https://cred.club",
+      "type": "funded_startup",
+      "domains": [
+        "fintech"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "Meesho",
+      "ats": "lever",
+      "token": "meesho",
+      "website": "https://www.meesho.com",
+      "type": "funded_startup",
+      "domains": [
+        "e-commerce"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "Zeta",
+      "ats": "lever",
+      "token": "zeta",
+      "website": "https://www.zeta.tech",
+      "type": "funded_startup",
+      "domains": [
+        "fintech"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "Upstox",
+      "ats": "lever",
+      "token": "upstox",
+      "website": "https://upstox.com",
+      "type": "funded_startup",
+      "domains": [
+        "fintech"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "Plivo",
+      "ats": "lever",
+      "token": "plivo",
+      "website": "https://www.plivo.com",
+      "type": "funded_startup",
+      "domains": [
+        "saas",
+        "communications"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "Hevo Data",
+      "ats": "lever",
+      "token": "hevodata",
+      "website": "https://hevodata.com",
+      "type": "funded_startup",
+      "domains": [
+        "data",
+        "saas"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "SpotDraft",
+      "ats": "lever",
+      "token": "spotdraft",
+      "website": "https://www.spotdraft.com",
+      "type": "funded_startup",
+      "domains": [
+        "saas",
+        "ai"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "smallcase",
+      "ats": "lever",
+      "token": "smallcase",
+      "website": "https://www.smallcase.com",
+      "type": "funded_startup",
+      "domains": [
+        "fintech"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "CleverTap",
+      "ats": "lever",
+      "token": "clevertap",
+      "website": "https://clevertap.com",
+      "type": "funded_startup",
+      "domains": [
+        "saas"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "Chargebee",
+      "ats": "lever",
+      "token": "chargebee",
+      "website": "https://www.chargebee.com",
+      "type": "funded_startup",
+      "domains": [
+        "saas",
+        "fintech"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "Whatfix",
+      "ats": "lever",
+      "token": "whatfix",
+      "website": "https://whatfix.com",
+      "type": "funded_startup",
+      "domains": [
+        "saas"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "Pocket FM",
+      "ats": "lever",
+      "token": "pocketfm",
+      "website": "https://www.pocketfm.com",
+      "type": "funded_startup",
+      "domains": [
+        "consumer"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "Nium",
+      "ats": "lever",
+      "token": "nium",
+      "website": "https://www.nium.com",
+      "type": "funded_startup",
+      "domains": [
+        "fintech"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "Acko",
+      "ats": "lever",
+      "token": "acko",
+      "website": "https://www.acko.com",
+      "type": "funded_startup",
+      "domains": [
+        "fintech",
+        "insurance"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "Ninja Van",
+      "ats": "lever",
+      "token": "ninjavan",
+      "website": "https://www.ninjavan.co",
+      "type": "funded_startup",
+      "domains": [
+        "logistics"
+      ],
+      "discovered_via": "web_search:2026-11-29"
+    },
+    {
+      "name": "ValGenesis",
+      "ats": "lever",
+      "token": "valgenesis",
+      "website": "https://www.valgenesis.com",
+      "type": "global_product",
+      "domains": [
+        "saas",
+        "life-sciences"
+      ],
+      "discovered_via": "web_search:2026-11-29"
+    },
+    {
+      "name": "TSMG",
+      "ats": "lever",
+      "token": "tsmg",
+      "website": null,
+      "type": "unknown",
+      "domains": [],
+      "discovered_via": "web_search:2026-11-29"
+    },
+    {
+      "name": "Model N",
+      "ats": "lever",
+      "token": "modeln",
+      "website": "https://www.modeln.com",
+      "type": "global_product",
+      "domains": [
+        "saas"
+      ],
+      "discovered_via": "web_search:2026-11-29"
+    },
+    {
+      "name": "Zeller",
+      "ats": "lever",
+      "token": "Zeller",
+      "website": "https://www.myzeller.com",
+      "type": "funded_startup",
+      "domains": [
+        "fintech"
+      ],
+      "discovered_via": "web_search:2026-11-29"
+    },
+    {
+      "name": "CXNPL",
+      "ats": "lever",
+      "token": "cxnpl",
+      "website": null,
+      "type": "unknown",
+      "domains": [],
+      "discovered_via": "web_search:2026-11-29"
+    },
+    {
+      "name": "Wing",
+      "ats": "lever",
+      "token": "getwingapp",
+      "website": null,
+      "type": "unknown",
+      "domains": [
+        "services"
+      ],
+      "discovered_via": "web_search:2026-11-29",
+      "note": "Remote-staffing provider (roles support client projects); type not verified"
+    },
+    {
+      "name": "Smart Working Solutions",
+      "ats": "lever",
+      "token": "smart-working-solutions",
+      "website": null,
+      "type": "staffing",
+      "domains": [],
+      "flags": [
+        "intermediary"
+      ],
+      "discovered_via": "web_search:2026-11-29"
+    },
+    {
+      "name": "Weekday (recruiting platform)",
+      "ats": "lever",
+      "token": "weekdayworks",
+      "website": null,
+      "type": "staffing",
+      "domains": [],
+      "flags": [
+        "intermediary"
+      ],
+      "discovered_via": "web_search:2026-11-29"
+    },
+    {
+      "name": "Deel",
+      "ats": "ashby",
+      "token": "deel",
+      "website": "https://www.deel.com",
+      "type": "global_product",
+      "domains": [
+        "hr-tech"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "PostHog",
+      "ats": "ashby",
+      "token": "posthog",
+      "website": "https://posthog.com",
+      "type": "funded_startup",
+      "domains": [
+        "devtools"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "Supabase",
+      "ats": "ashby",
+      "token": "supabase",
+      "website": "https://supabase.com",
+      "type": "funded_startup",
+      "domains": [
+        "devtools"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "Sarvam AI",
+      "ats": "ashby",
+      "token": "sarvam",
+      "website": "https://www.sarvam.ai",
+      "type": "funded_startup",
+      "domains": [
+        "ai"
+      ],
+      "discovered_via": "web_search:2026-11-29"
+    },
+    {
+      "name": "Harvey",
+      "ats": "ashby",
+      "token": "harvey",
+      "website": "https://www.harvey.ai",
+      "type": "funded_startup",
+      "domains": [
+        "ai",
+        "legal-tech"
+      ],
+      "discovered_via": "web_search:2026-11-29"
+    },
+    {
+      "name": "Atlan",
+      "ats": "ashby",
+      "token": "atlan",
+      "website": "https://atlan.com",
+      "type": "funded_startup",
+      "domains": [
+        "data",
+        "saas"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "Composio",
+      "ats": "ashby",
+      "token": "composio",
+      "website": "https://composio.dev",
+      "type": "funded_startup",
+      "domains": [
+        "ai",
+        "devtools"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "Rippling",
+      "ats": "ashby",
+      "token": "rippling",
+      "website": "https://www.rippling.com",
+      "type": "global_product",
+      "domains": [
+        "hr-tech"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "Ramp",
+      "ats": "ashby",
+      "token": "ramp",
+      "website": "https://ramp.com",
+      "type": "funded_startup",
+      "domains": [
+        "fintech"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "ElevenLabs",
+      "ats": "ashby",
+      "token": "elevenlabs",
+      "website": "https://elevenlabs.io",
+      "type": "funded_startup",
+      "domains": [
+        "ai"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "Zepto",
+      "ats": "ashby",
+      "token": "zepto",
+      "website": "https://www.zeptonow.com",
+      "type": "funded_startup",
+      "domains": [
+        "e-commerce",
+        "logistics"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "Plane",
+      "ats": "ashby",
+      "token": "plane",
+      "website": "https://plane.so",
+      "type": "funded_startup",
+      "domains": [
+        "saas"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "Bespoke Labs",
+      "ats": "ashby",
+      "token": "bespokelabs",
+      "website": null,
+      "type": "funded_startup",
+      "domains": [
+        "ai"
+      ],
+      "discovered_via": "web_search:2026-11-29"
+    },
+    {
+      "name": "Glean",
+      "ats": "ashby",
+      "token": "glean",
+      "website": "https://www.glean.com",
+      "type": "funded_startup",
+      "domains": [
+        "ai",
+        "saas"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "Safe Security",
+      "ats": "lever",
+      "token": "safe",
+      "website": null,
+      "type": "funded_startup",
+      "domains": [
+        "security"
+      ],
+      "discovered_via": "web_search:2026-11-29"
+    },
+    {
+      "name": "Netomi",
+      "ats": "lever",
+      "token": "netomi",
+      "website": null,
+      "type": "funded_startup",
+      "domains": [
+        "ai",
+        "saas"
+      ],
+      "discovered_via": "web_search:2026-11-29"
+    },
+    {
+      "name": "Kenko Health",
+      "ats": "lever",
+      "token": "kenko",
+      "website": null,
+      "type": "funded_startup",
+      "domains": [
+        "health-tech"
+      ],
+      "discovered_via": "web_search:2026-11-29"
+    },
+    {
+      "name": "Aspire",
+      "ats": "greenhouse",
+      "token": "aspire",
+      "website": null,
+      "type": "funded_startup",
+      "domains": [
+        "fintech"
+      ],
+      "discovered_via": "web_search:2026-11-29"
+    },
+    {
+      "name": "Khatabook",
+      "ats": "lever",
+      "token": "khatabook",
+      "website": null,
+      "type": "funded_startup",
+      "domains": [
+        "fintech"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "ShareChat",
+      "ats": "lever",
+      "token": "sharechat",
+      "website": null,
+      "type": "funded_startup",
+      "domains": [
+        "consumer"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "Dream Sports",
+      "ats": "lever",
+      "token": "dreamsports",
+      "website": null,
+      "type": "funded_startup",
+      "domains": [
+        "consumer"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "Rapido",
+      "ats": "lever",
+      "token": "rapido",
+      "website": null,
+      "type": "funded_startup",
+      "domains": [
+        "mobility"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "MPL",
+      "ats": "lever",
+      "token": "mpl",
+      "website": null,
+      "type": "funded_startup",
+      "domains": [
+        "consumer"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "Unacademy",
+      "ats": "lever",
+      "token": "unacademy",
+      "website": null,
+      "type": "funded_startup",
+      "domains": [
+        "edtech"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "CARS24",
+      "ats": "lever",
+      "token": "cars24",
+      "website": null,
+      "type": "funded_startup",
+      "domains": [
+        "automotive"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "Spinny",
+      "ats": "lever",
+      "token": "spinny",
+      "website": null,
+      "type": "funded_startup",
+      "domains": [
+        "automotive"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "Zetwerk",
+      "ats": "lever",
+      "token": "zetwerk",
+      "website": null,
+      "type": "funded_startup",
+      "domains": [
+        "manufacturing"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "OfBusiness",
+      "ats": "lever",
+      "token": "ofbusiness",
+      "website": null,
+      "type": "funded_startup",
+      "domains": [
+        "b2b"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "Licious",
+      "ats": "lever",
+      "token": "licious",
+      "website": null,
+      "type": "funded_startup",
+      "domains": [
+        "e-commerce"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "Urban Company",
+      "ats": "lever",
+      "token": "urbancompany",
+      "website": null,
+      "type": "funded_startup",
+      "domains": [
+        "on-demand services"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "Jupiter",
+      "ats": "lever",
+      "token": "jupiter",
+      "website": null,
+      "type": "funded_startup",
+      "domains": [
+        "fintech"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "slice",
+      "ats": "lever",
+      "token": "slice",
+      "website": null,
+      "type": "funded_startup",
+      "domains": [
+        "fintech"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "Juspay",
+      "ats": "lever",
+      "token": "juspay",
+      "website": null,
+      "type": "funded_startup",
+      "domains": [
+        "fintech"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "LeadSquared",
+      "ats": "lever",
+      "token": "leadsquared",
+      "website": null,
+      "type": "funded_startup",
+      "domains": [
+        "saas"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "Simpl",
+      "ats": "lever",
+      "token": "simpl",
+      "website": null,
+      "type": "funded_startup",
+      "domains": [
+        "fintech"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "KreditBee",
+      "ats": "lever",
+      "token": "kreditbee",
+      "website": null,
+      "type": "funded_startup",
+      "domains": [
+        "fintech"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "MobiKwik",
+      "ats": "lever",
+      "token": "mobikwik",
+      "website": null,
+      "type": "funded_startup",
+      "domains": [
+        "fintech"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "apna",
+      "ats": "lever",
+      "token": "apna",
+      "website": null,
+      "type": "funded_startup",
+      "domains": [
+        "hr-tech"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "Vedantu",
+      "ats": "lever",
+      "token": "vedantu",
+      "website": null,
+      "type": "funded_startup",
+      "domains": [
+        "edtech"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "Lenskart",
+      "ats": "lever",
+      "token": "lenskart",
+      "website": null,
+      "type": "funded_startup",
+      "domains": [
+        "e-commerce"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "Increff",
+      "ats": "lever",
+      "token": "increff",
+      "website": null,
+      "type": "funded_startup",
+      "domains": [
+        "saas"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "Darwinbox",
+      "ats": "lever",
+      "token": "darwinbox",
+      "website": null,
+      "type": "funded_startup",
+      "domains": [
+        "hr-tech"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "Keka",
+      "ats": "lever",
+      "token": "keka",
+      "website": null,
+      "type": "funded_startup",
+      "domains": [
+        "hr-tech"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "Hiver",
+      "ats": "lever",
+      "token": "hiver",
+      "website": null,
+      "type": "funded_startup",
+      "domains": [
+        "saas"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "Park+",
+      "ats": "lever",
+      "token": "park-plus",
+      "website": null,
+      "type": "funded_startup",
+      "domains": [
+        "mobility"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "FamPay",
+      "ats": "lever",
+      "token": "fampay",
+      "website": null,
+      "type": "funded_startup",
+      "domains": [
+        "fintech"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "Jar",
+      "ats": "lever",
+      "token": "jar",
+      "website": null,
+      "type": "funded_startup",
+      "domains": [
+        "fintech"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "PharmEasy",
+      "ats": "lever",
+      "token": "pharmeasy",
+      "website": null,
+      "type": "funded_startup",
+      "domains": [
+        "health-tech"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "NoBroker",
+      "ats": "lever",
+      "token": "nobroker",
+      "website": null,
+      "type": "funded_startup",
+      "domains": [
+        "proptech"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "Practo",
+      "ats": "lever",
+      "token": "practo",
+      "website": null,
+      "type": "funded_startup",
+      "domains": [
+        "health-tech"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "Quizizz",
+      "ats": "lever",
+      "token": "quizizz",
+      "website": null,
+      "type": "funded_startup",
+      "domains": [
+        "edtech"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "Observe.AI",
+      "ats": "lever",
+      "token": "observeai",
+      "website": null,
+      "type": "funded_startup",
+      "domains": [
+        "ai",
+        "saas"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "Atlys",
+      "ats": "ashby",
+      "token": "atlys",
+      "website": null,
+      "type": "funded_startup",
+      "domains": [
+        "travel"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "Rocketlane",
+      "ats": "ashby",
+      "token": "rocketlane",
+      "website": null,
+      "type": "funded_startup",
+      "domains": [
+        "saas"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "Sprinto",
+      "ats": "ashby",
+      "token": "sprinto",
+      "website": null,
+      "type": "funded_startup",
+      "domains": [
+        "saas"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "Seekho",
+      "ats": "ashby",
+      "token": "seekho",
+      "website": null,
+      "type": "funded_startup",
+      "domains": [
+        "edtech"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "Kuku FM",
+      "ats": "ashby",
+      "token": "kukufm",
+      "website": null,
+      "type": "funded_startup",
+      "domains": [
+        "consumer"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "SuperOps",
+      "ats": "ashby",
+      "token": "superops",
+      "website": null,
+      "type": "funded_startup",
+      "domains": [
+        "saas"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "Zluri",
+      "ats": "ashby",
+      "token": "zluri",
+      "website": null,
+      "type": "funded_startup",
+      "domains": [
+        "saas"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "Scaler",
+      "ats": "ashby",
+      "token": "scaler",
+      "website": null,
+      "type": "funded_startup",
+      "domains": [
+        "edtech"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "Plum",
+      "ats": "ashby",
+      "token": "plum",
+      "website": null,
+      "type": "funded_startup",
+      "domains": [
+        "health-tech",
+        "hr-tech"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "Pazcare",
+      "ats": "ashby",
+      "token": "pazcare",
+      "website": null,
+      "type": "funded_startup",
+      "domains": [
+        "hr-tech"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "HackerEarth",
+      "ats": "ashby",
+      "token": "hackerearth",
+      "website": null,
+      "type": "funded_startup",
+      "domains": [
+        "hr-tech"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "Gushwork",
+      "ats": "ashby",
+      "token": "gushwork",
+      "website": null,
+      "type": "funded_startup",
+      "domains": [
+        "ai"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "Smallest AI",
+      "ats": "ashby",
+      "token": "smallest",
+      "website": null,
+      "type": "funded_startup",
+      "domains": [
+        "ai"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "TrueFoundry",
+      "ats": "ashby",
+      "token": "truefoundry",
+      "website": null,
+      "type": "funded_startup",
+      "domains": [
+        "ai"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "Springworks",
+      "ats": "ashby",
+      "token": "springworks",
+      "website": null,
+      "type": "funded_startup",
+      "domains": [
+        "hr-tech"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "HighRadius",
+      "ats": "greenhouse",
+      "token": "highradius",
+      "website": null,
+      "type": "global_product",
+      "domains": [
+        "fintech",
+        "saas"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "ThoughtSpot",
+      "ats": "greenhouse",
+      "token": "thoughtspot",
+      "website": null,
+      "type": "global_product",
+      "domains": [
+        "data"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "udaan",
+      "ats": "greenhouse",
+      "token": "udaan",
+      "website": null,
+      "type": "funded_startup",
+      "domains": [
+        "b2b"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "Clear",
+      "ats": "greenhouse",
+      "token": "cleartax",
+      "website": null,
+      "type": "funded_startup",
+      "domains": [
+        "fintech"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "Toast",
+      "ats": "greenhouse",
+      "token": "toast",
+      "website": null,
+      "type": "global_product",
+      "domains": [
+        "saas"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "Chargebee",
+      "ats": "greenhouse",
+      "token": "chargebee",
+      "website": null,
+      "type": "funded_startup",
+      "domains": [
+        "saas"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "Freshworks",
+      "ats": "greenhouse",
+      "token": "freshworks",
+      "website": null,
+      "type": "global_product",
+      "domains": [
+        "saas"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "Swiggy",
+      "ats": "greenhouse",
+      "token": "swiggy",
+      "website": null,
+      "type": "funded_startup",
+      "domains": [
+        "on-demand"
+      ],
+      "discovered_via": "agent_knowledge"
+    },
+    {
+      "name": "Weekday AI (recruiting platform, Workable)",
+      "ats": "workable",
+      "token": "weekday-1",
+      "website": null,
+      "type": "staffing",
+      "domains": [],
+      "flags": [
+        "intermediary"
+      ],
+      "discovered_via": "web_search:2026-11-29 (phase 3b)"
+    },
+    {
+      "name": "Lokal",
+      "ats": "workable",
+      "token": "lokal-app",
+      "website": null,
+      "type": "funded_startup",
+      "domains": [
+        "consumer"
+      ],
+      "flags": [],
+      "discovered_via": "web_search:2026-11-29 (phase 3b)"
+    },
+    {
+      "name": "Accellor",
+      "ats": "workable",
+      "token": "accellor",
+      "website": null,
+      "type": "services",
+      "domains": [
+        "software services"
+      ],
+      "flags": [],
+      "discovered_via": "web_search:2026-11-29 (phase 3b)"
+    },
+    {
+      "name": "Activate Talent",
+      "ats": "workable",
+      "token": "careersactivatetalent",
+      "website": null,
+      "type": "staffing",
+      "domains": [],
+      "flags": [
+        "intermediary"
+      ],
+      "discovered_via": "web_search:2026-11-29 (phase 3b)"
+    },
+    {
+      "name": "Updraft",
+      "ats": "workable",
+      "token": "updraft",
+      "website": null,
+      "type": "funded_startup",
+      "domains": [
+        "fintech"
+      ],
+      "flags": [],
+      "discovered_via": "web_search:2026-11-29 (phase 3b)"
+    },
+    {
+      "name": "Virallens",
+      "ats": "workable",
+      "token": "virallens",
+      "website": null,
+      "type": "unknown",
+      "domains": [],
+      "flags": [],
+      "discovered_via": "web_search:2026-11-29 (phase 3b)"
+    },
+    {
+      "name": "GSSTech Group",
+      "ats": "workable",
+      "token": "gsstech-group",
+      "website": null,
+      "type": "services",
+      "domains": [],
+      "flags": [],
+      "discovered_via": "web_search:2026-11-29 (phase 3b)"
+    },
+    {
+      "name": "Full Creative",
+      "ats": "recruitee",
+      "token": "fullcreative",
+      "website": null,
+      "type": "product",
+      "domains": [
+        "saas"
+      ],
+      "flags": [],
+      "discovered_via": "web_search:2026-11-29 (phase 3b)"
+    },
+    {
+      "name": "Distro",
+      "ats": "lever",
+      "token": "distro",
+      "website": null,
+      "type": "unknown",
+      "domains": [],
+      "flags": [],
+      "discovered_via": "web_search:2026-11-29 (phase 3b)"
+    },
+    {
+      "name": "Simpplr",
+      "ats": "greenhouse",
+      "token": "simpplr",
+      "website": null,
+      "type": "funded_startup",
+      "domains": [
+        "saas",
+        "hr-tech"
+      ],
+      "flags": [],
+      "discovered_via": "web_search:2026-11-29 (phase 3b)"
+    }
+  ]
+}
